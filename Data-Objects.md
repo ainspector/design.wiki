@@ -73,5 +73,5 @@ Each category includes rules that address a related set of accessibility require
 
 ## Rules
 
-* [http://dev.oaa-accessibility.org/ruleset/ARIA_STRICT/ Current list of rules (OAA Coding Practices website)]
-* [https://trac.ainspector.org/design/wiki/interaction-design/conceptual-model#accessibility-rule Definition of an Accessibility Rule in the Conceptual Model for Web Accessibility Evaluation]
+* [Definition of Accessibility Rule in Conceptual Model for Web Accessibility Evaluation](https://github.com/ainspector/design/wiki/Conceptual-Model-for-Web-Accessibility-Evaluation#accessibility-rule)
+* [HTML5 and ARIA Techniques Ruleset : Functional Accessibility Evaluator 2.1](https://fae.disability.illinois.edu/rulesets/ruleset/ARIA_STRICT/)
