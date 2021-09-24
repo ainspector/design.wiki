@@ -1,14 +1,14 @@
-<h2 id="gettingstarted:conceptualfoundation">Getting Started: Conceptual Foundation</h2>
+<h2>Overview</h2>
 
 <p>All web accessibility tools that are based on the OpenAjax Alliance Evaluation Library assume a familiarity with the following standards and concepts.</p>
 
-<h3>Accessibility Standards</h3>
+<h2>Accessibility Standards</h2>
 <ul>
 <li><a href="http://www.w3.org/TR/WCAG20/">Web Content Accessibility Guidelines (WCAG) 2.0</a></li>
 <li><a href="http://www.w3.org/TR/wai-aria/">Accessible Rich Internet Applications (WAI-ARIA) 1.0</a></li>
 </ul>
 
-<h3>Basic Concepts</h3>
+<h2>Basic Concepts</h2>
 <dl>
 <dt><em>Rule</em></dt>
 <dd>A low-level accessibility compliance requirement with numerous components, the most basic of which are a <em>definition</em>, an <em>evaluation function</em>, and <em>result messages</em>. When a rule is evaluated, it is assigned a <em>rule result value</em>.</dd>
@@ -29,7 +29,7 @@
 <dd>The result of a rule evaluation with respect to one of its target elements.</dd>
 </dl>
 
-<h3>Rule and element result values</h3>
+<h2>Rule and element result values</h2>
 
 <table border="1" cellspacing="0">
 <colgroup>
@@ -93,7 +93,7 @@
 </tbody>
 </table>
 
-<h3>More about rules, target resources and result values</h3>
+<h2>More about rules, target resources and result values</h2>
 <ul>
 <li>A rule tests target resources for specific accessibility features.</li>
 <li>Some rules are fully automated and return pass or fail results and messages.</li>
@@ -103,7 +103,7 @@
 <li>Rules also include information on accessibility techniques and links to related resources to help developers understand how to meet the rquirements of a rule.</li>
 </ul>
 
-<h3>AInspector Sidebar: Navigation hints and shortcuts</h3>
+<h2>AInspector Sidebar: Navigation hints and shortcuts</h2>
 <ul>
 <li>Buttons, table column headers and other widgets have tooltips that describe their meanings and/or functionality.</li>
 <li>Use the up and down arrow keys to navigate within tables.</li>
