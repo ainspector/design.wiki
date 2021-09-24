@@ -1,5 +1,3 @@
-# Conceptual Model for Web Accessibility Evaluation
-
 A conceptual model describes all of the objects, actions and concepts, and their relationships within a system.
 
 This conceptual model also serves as the foundation for [http://trac.web-accessibility-best-practices.org/wiki/design/conceptual-model the conceptual model for web accessibility coding practices].
