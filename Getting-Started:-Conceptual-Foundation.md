@@ -2,7 +2,7 @@
 
 <p>All web accessibility tools that are based on the OpenAjax Alliance Evaluation Library assume a familiarity with the following standards and concepts.</p>
 
-<h2>Accessibility Standards</h2>
+<h3>Accessibility Standards</h3>
 <ul>
 <li><a href="http://www.w3.org/TR/WCAG20/">Web Content Accessibility Guidelines (WCAG) 2.0</a></li>
 <li><a href="http://www.w3.org/TR/wai-aria/">Accessible Rich Internet Applications (WAI-ARIA) 1.0</a></li>
