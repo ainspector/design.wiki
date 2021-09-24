@@ -2,8 +2,6 @@
 
 A conceptual model describes all of the objects, actions and concepts, and their relationships within a system.
 
-This conceptual model also serves as the foundation for the [conceptual model for web accessibility coding practices](http://trac.web-accessibility-best-practices.org/wiki/design/conceptual-model).
-
 ## A. Web resource objects
 
 1. **element**: an HTML element, its attributes and properties
